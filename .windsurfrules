@@ -1,0 +1,7 @@
+# paraOS — Windsurf rules
+
+All agent instructions for this repository live in `AGENTS.md` at the root.
+
+Folder-scoped behavior lives in `AGENTS.md` files within each PARA bucket (`00-inbox/`, `01-projects/`, `02-areas/`, `03-resources/`, `04-archive/`). Read the nearest one for whichever folder you're working in.
+
+Workflow playbooks under `workflows/` describe named operations (capture, triage, plan-project, weekly-review, distill, express, archive). Run the matching file when the user asks for an operation by name.

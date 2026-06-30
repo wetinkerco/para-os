@@ -1,0 +1,8 @@
+---
+description: paraOS agent instructions live in root AGENTS.md
+alwaysApply: true
+---
+
+This vault uses paraOS. Read [AGENTS.md](../../AGENTS.md) at the repo root for all agent instructions. Folder-scoped behavior lives in `AGENTS.md` files within each PARA bucket; read the nearest one for the folder you're working in.
+
+Workflow playbooks are under [workflows/](../../workflows/). Do not invent your own; follow the named one when the user asks.

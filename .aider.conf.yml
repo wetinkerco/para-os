@@ -1,0 +1,8 @@
+# paraOS: Aider config
+#
+# Auto-load the root agent instructions every session. Aider treats files in
+# `read` as read-only context the model always sees.
+
+read:
+  - AGENTS.md
+  - memory/constitution.md
